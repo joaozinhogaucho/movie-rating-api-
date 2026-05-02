@@ -34,7 +34,7 @@ public class OmdbClient {
                     .retrieve()
                     .body(OmdbResponse.class);
         } catch (RestClientException ex) {
-            log.error("Erro ao comunicar com a OMDb API: {}", ex.getMessage());
+            log.error("Erro ao comunicar com a OMDb API para o título: {}", title);
             throw new OmdbApiException("Falha na comunicação com a OMDb API", ex);
         }
     }

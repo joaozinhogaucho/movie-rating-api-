@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+omdb:
+  api-url: https://www.omdbapi.com
+  api-key: ${OMDB_API_KEY:}
